@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercice Révision - Site One-Page Complet avec Icônes Animées</title>
+  
+  <!-- CDN FontAwesome : Obligatoire pour charger les icônes (fa-solid, etc.) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Feuilles de style CSS -->
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+     ====== DÉBUT DU WRAPPER (CONTENEUR GLOBAL) ===============================
+     ========================================================================== -->
+  <div id="wrapper">
+
+
+    <!-- ==========================================================================
+       ------ DÉBUT DE LA NAVIGATION (<nav>) -------------------------------------
+       ========================================================================== -->
+    <nav class="barre-nav">
+      
+      <!-- Checkbox masquée pour piloter le menu hamburger sur mobile -->
+      <input type="checkbox" id="bouton-menu-checkbox" class="menu-checkbox">
+      
+      <!-- Bouton Hamburger visible uniquement sur mobile -->
+      <label for="bouton-menu-checkbox" class="hamburger-icone">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Liste des liens de navigation ancrés (#) -->
+      <ul class="liens-nav">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#tarifs">Tarifs</a></li>
+        <li><a href="#presentation">À Propos</a></li>
+        <li><a href="#temoignages">Témoignages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      
+    </nav>
+    <!-- ==========================================================================
+       ------ FIN DE LA NAVIGATION (</nav>) -------------------------------------
+       ========================================================================== -->
+
+
+    <!-- ==========================================================================
+       ------ DÉBUT DE L'EN-TÊTE / HERO (<header>) --------------------------------
+       ========================================================================== -->
+    <header id="accueil" class="entete-page">
+      
+      <div class="entete-texte">
+        <h1>Échappées Belles</h1>
+        <h2>Découvrez le monde à votre rythme</h2>
+        <p>Bienvenue sur notre carnet de bord de voyage en version One-Page.</p>
+      </div>
+      
+      <div class="entete-image">
+        <img src="img/banniere.jpg" alt="Paysage de montagnes">
+      </div>
+      
+    </header>
+    <!-- ==========================================================================
+       ------ FIN DE L'EN-TÊTE / HERO (</header>) -------------------------------
+       ========================================================================== -->
+
+
+    <!-- ==========================================================================
+       ------ DÉBUT DU CONTENU PRINCIPAL (<main>) -------------------------------
+       ========================================================================== -->
+    <main class="zone-principale">
+
+
+      <!-- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+         ... DÉBUT DE LA SECTION DESTINATIONS (<section id="destinations">) ........
+         . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . -->
+      <section id="destinations" class="zone-destinations">
+        
+        <h2>Nos Destinations Vedettes</h2>
+        
+        <div class="grille-voyages">
+          
+          <article class="carte-voyage">
+            <img src="img/destination1.jpg" alt="Les îles Cyclades">
+            <div class="carte-texte">
+              <h3>Les îles Cyclades</h3>
+              <p>Un voyage unique au cœur de la mer Égée, entre maisons blanches et dômes bleus.</p>
+            </div>
+          </article>
+
+          <article class="carte-voyage">
+            <img src="img/destination2.jpg" alt="Kyoto en automne">
+            <div class="carte-texte">
+              <h3>Kyoto en Automne</h3>
+              <p>Découvrez les temples japonais entourés de feuilles d'érables aux couleurs flamboyantes.</p>
+            </div>
+          </article>
+          
+        </div>
+        
+      </section>
+      <!-- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+         ... FIN DE LA SECTION DESTINATIONS (</section>) ..........................
+         . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . -->
+
+
+      <!-- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+         ... DÉBUT DE LA COLONNE LATÉRALE (<aside>) ..............................
+         . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . -->
+      <aside class="colonne-laterale">
+        
+        <h3>Dernières Actus</h3>
+        <p>Notre guide complet sur le sac à dos idéal est enfin disponible en téléchargement !</p>
+        
+        <hr> 
+        
+        <h3>Conseil du jour</h3>
+        <p>Pensez toujours à vérifier la validité de votre passeport au moins 6 mois avant votre départ.</p>
+        
+      </aside>
+      <!-- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+         ... FIN DE LA COLONNE LATÉRALE (</aside>) ................................
+         . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . -->
+
+
+    </main>
+    <!-- ==========================================================================
+       ------ FIN DU CONTENU PRINCIPAL (</main>) ---------------------------------
+       ========================================================================== -->
+
+
+    <!-- ==========================================================================
+       ------ DÉBUT SECTION : RACCOURCIS ICÔNES (BULLES ANIMÉES) -----------------
+       ========================================================================== -->
+    <section class="section-raccourcis">
+      <ul class="liste-raccourcis">
+        
+        <!-- Bulle 1 : Nous connaître -->
+        <li>
+          <a href="#presentation" class="bulle-lien">
+            <div class="contenu-bulle">
+              <i class="fa-solid fa-face-smile"></i>
+              <span>Nous connaître</span>
+            </div>
+          </a>
+        </li>
+
+        <!-- Bulle 2 : Informations -->
+        <li>
+          <a href="#tarifs" class="bulle-lien">
+            <div class="contenu-bulle">
+              <i class="fa-solid fa-question"></i>
+              <span>Informations</span>
+            </div>
+          </a>
+        </li>
+
+        <!-- Bulle 3 : Notre travail -->
+        <li>
+          <a href="#destinations" class="bulle-lien">
+            <div class="contenu-bulle">
+              <i class="fa-solid fa-wrench"></i>
+              <span>Notre travail</span>
+            </div>
+          </a>
+        </li>
+
+        <!-- Bulle 4 : Contact -->
+        <li>
+          <a href="#contact" class="bulle-lien">
+            <div class="contenu-bulle">
+              <i class="fa-solid fa-phone"></i>
+              <span>Contactez-nous</span>
+            </div>
+          </a>
+        </li>
+
+      </ul>
+    </section>
+    <!-- ==========================================================================
+       ------ FIN SECTION : RACCOURCIS ICÔNES ------------------------------------
+       ========================================================================== -->
+
+
+    <!-- ==========================================================================
+       ------ DÉBUT DE LA SECTION GALERIE PHOTO (<section id="galerie">) ----------
+       ========================================================================== -->
+    <section id="galerie" class="zone-galerie">
+      
+      <h2>Souvenirs de Voyage</h2>
+      <p>Quelques clichés instantanés pris sur le vif tout autour du globe.</p>
+      
+      <!-- Conteneur Grid/Flex pour aligner nos cadres Polaroid -->
+      <div class="conteneur-polaroids">
+        
+        <!-- Photo Polaroid 1 -->
+        <div class="polaroid">
+          <img src="img/galerie1.jpg" alt="Couché de soleil sur la plage">
+          <p class="caption">Plage de sable fin - 2026</p>
+        </div>
+
+        <!-- Photo Polaroid 2 -->
+        <div class="polaroid">
+          <img src="img/galerie2.jpg" alt="Randonnée en haute montagne">
+          <p class="caption">Sommet des Alpes 🏔️</p>
+        </div>
+
+        <!-- Photo Polaroid 3 -->
+        <div class="polaroid">
+          <img src="img/galerie3.jpg" alt="Ruelle pittoresque">
+          <p class="caption">Flânerie à Rome</p>
+        </div>
+        
+      </div>
+      
+    </section>
+    <!-- ==========================================================================
+       ------ FIN DE LA SECTION GALERIE PHOTO (</section>) -----------------------
+       ========================================================================== -->
+
+
+    <!-- ==========================================================================
+       ------ DÉBUT DE LA SECTION TARIFS (<section id="tarifs">) -----------------
+       ========================================================================== -->
+    <section id="tarifs" class="zone-tableau">
+      
+      <h2>Nos Guides de Voyage</h2>
+      <p>Voici les tarifs de nos guides complets au format numérique ou papier.</p>
+      
+      <div class="defilement-tableau">
+        <table class="tableau-prix">
+          <thead>
+            <tr>
+              <th>Guide Écrit</th>
+              <th>Format Disponible</th>
+              <th>Nombre de Pages</th>
+              <th>Prix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Guide Grèce</strong></td>
+              <td>PDF / Papier</td>
+              <td>120 pages</td>
+              <td>15 €</td>
+            </tr>
+            <tr>
+              <td><strong>Guide Japon</strong></td>
+              <td>PDF uniquement</td>
+              <td>180 pages</td>
+              <td>12 €</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+    </section>
+    <!-- ==========================================================================
+       ------ FIN DE LA SECTION TARIFS (</section>) ------------------------------
+       ========================================================================== -->
+
+
+    <!-- ==========================================================================
+       ------ DÉBUT DE LA SECTION À PROPOS (<section id="presentation">) ---------
+       ========================================================================== -->
+    <section id="presentation" class="text-section">
+      
+      <h2>Qui sommes-nous ?</h2>
+      <p>
+        Nous sommes deux passionnés de photographie et de grands espaces. À travers ce site, 
+        nous partageons nos itinéraires, nos conseils pratiques et nos carnets de route pour 
+        vous aider à planifier vos propres aventures sans stress.
+      </p>
+      <p>
+        Chaque guide présent sur ce site a été rédigé à la main après plusieurs semaines passées 
+        sur le terrain, à la rencontre des populations locales.
+      </p>
+      
+    </section>
+    <!-- ==========================================================================
+       ------ FIN DE LA SECTION À PROPOS (</section>) ----------------------------
+       ========================================================================== -->
+
+
+    <!-- ==========================================================================
+       ------ DÉBUT DE LA SECTION TÉMOIGNAGES (<section id="temoignages">) -------
+       ========================================================================== -->
+    <section id="temoignages" class="zone-temoignages">
+
+      <h2>Ce que disent nos voyageurs</h2>
+      <p>Découvrez les derniers avis laissés par les membres de notre communauté.</p>
+
+      <div class="conteneur-avis">
+
+        <!-- Premier avis (Carte standard) -->
+        <article class="carte-avis">
+          <div class="avis-auteur">
+            <strong>Marc A.</strong>
+            <span class="date-avis">Posté le 10/05/2026</span>
+          </div>
+          <p class="avis-texte">
+            "Le guide sur le Japon m'a sauvé la vie à Kyoto ! Les itinéraires sortent vraiment des sentiers battus."
+          </p>
+        </article>
+
+        <!-- Deuxième avis (Carte vedette avec Badge Absolu) -->
+        <article class="carte-avis avis-vedette">
+          <span class="badge-top">Top Voyageur</span>
+          
+          <div class="avis-auteur">
+            <strong>Sophie L.</strong>
+            <span class="date-avis">Posté le 02/06/2026</span>
+          </div>
+          <p class="avis-texte">
+            "Une expérience incroyable. Le site One-page est super fluide, je trouve toutes les infos en un clic."
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+    <!-- ==========================================================================
+       ------ FIN DE LA SECTION TÉMOIGNAGES (</section>) -------------------------
+       ========================================================================== -->
+
+
+    <!-- ==========================================================================
+       ------ DÉBUT DE LA SECTION CONTACT (<section id="contact">) ---------------
+       ========================================================================== -->
+    <section id="contact" class="contact-section">
+      
+      <h2>Contactez-nous</h2>
+      <p>Une question ou envie de nous faire un retour ? Écrivez-nous via le formulaire ci-dessous.</p>
+
+      <form action="#" method="POST" class="form-contact">
+        
+        <div class="champ-formulaire">
+          <label for="nom-user">Votre nom complet :</label>
+          <input type="text" id="nom-user" name="nom" placeholder="Ex: Jean Dupont" required>
+        </div>
+
+        <div class="champ-formulaire">
+          <label for="email-user">Votre adresse email :</label>
+          <input type="email" id="email-user" name="email" placeholder="Ex: jean@email.com" required>
+        </div>
+
+        <div class="champ-formulaire">
+          <label for="message-user">Votre message :</label>
+          <textarea id="message-user" name="message" rows="4" placeholder="Votre texte ici..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-envoi">Envoyer le message</button>
+        
+      </form>
+      
+    </section>
+    <!-- ==========================================================================
+       ------ FIN DE LA SECTION CONTACT (</section>) -----------------------------
+       ========================================================================== -->
+
+
+    <!-- ==========================================================================
+       ------ DÉBUT DU PIED DE PAGE (<footer>) ----------------------------------
+       ========================================================================== -->
+    <footer class="pied-page">
+      <p>&copy; 2026 - Mon Site One-Page - BES Webdev IFOSUP</p>
+    </footer>
+    <!-- ==========================================================================
+       ------ FIN DU PIED DE PAGE (<footer>) -----------------------------------
+       ========================================================================== -->
+
+
+  </div> 
+  <!-- ==========================================================================
+     ====== FIN DU WRAPPER (CONTENEUR GLOBAL) =================================
+     ========================================================================== -->
+
+</body>
+</html>
